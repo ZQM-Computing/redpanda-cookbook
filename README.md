@@ -27,6 +27,10 @@ A **Redpanda cookbook** — Kafka-compatible streaming for geospatial events. Re
 
 Engineers who stream geospatial events between services.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - Redpanda via Docker
